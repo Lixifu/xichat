@@ -1,0 +1,83 @@
+# Environment variables and local secrets
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Node.js / Next.js
+node_modules/
+.next/
+out/
+.turbo/
+coverage/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local-only clients
+/qt/
+
+# Local analysis and generated documentation
+/BACKEND_FUNCTION_REFERENCE.md
+/SECURITY_AUDIT_REPORT.md
+
+# CMake / C++ / Qt build output
+build/
+build-*/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Testing/
+dist/
+*.user
+*.user.*
+*.autosave
+*.qmlc
+*.jsc
+moc_*
+qrc_*
+ui_*
+*.obj
+*.o
+*.a
+*.lib
+*.dll
+*.so
+*.dylib
+*.exe
+*.pdb
+*.ilk
+
+# Deployment and packaged artifacts
+.deploy-artifacts/
+deploy/*.tar
+deploy/*.tar.gz
+deploy/*.tgz
+deploy/*.zip
+
+# Logs, caches and temporary files
+*.log
+logs/
+tmp/
+temp/
+.cache/
+.security-tools/
+.security-audit/
+*.tmp
+*.bak
+
+# Editors and operating systems
+.vscode/
+.idea/
+.vs/
+.DS_Store
+Thumbs.db
+Desktop.ini
